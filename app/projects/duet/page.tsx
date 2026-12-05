@@ -80,6 +80,22 @@ export default function DuetPage() {
             />
           </div>
         </section>
+        <section id="support" className="mx-auto max-w-7xl px-5 py-16 sm:px-8 md:py-24">
+          <p className="agency-kicker">Duet support</p>
+          <h2 className="mt-4 text-4xl font-semibold">Need help with Duet?</h2>
+          <p className="mt-5 max-w-2xl text-lg leading-relaxed text-cool-white/85">
+            To change a chord or scale, tap Edit session and choose a step.
+            To hear one hand, tap the speaker above its keyboard. Your sessions
+            are saved on this device, so check here before deleting the app.
+          </p>
+          <p className="mt-4 max-w-2xl text-lg leading-relaxed text-cool-white/85">
+            For help, email <a className="underline underline-offset-4" href="mailto:jay@nwaapps.com">jay@nwaapps.com</a>.
+            Include your device model, app version and what happened.
+          </p>
+          <Link className="mt-6 inline-block font-medium underline underline-offset-4 hover:text-neon-pink" href="/projects/duet/privacy">
+            Duet privacy policy
+          </Link>
+        </section>
         <ProjectHelpCTA />
       </main>
       <Footer />
