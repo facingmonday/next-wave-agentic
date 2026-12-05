@@ -4,6 +4,7 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { ProjectHelpCTA } from "@/components/ProjectHelpCTA";
 import { buildProjectMetadata } from "@/lib/project-metadata";
+import { SongExamples } from "./SongExamples";
 
 export const metadata = buildProjectMetadata("duet");
 
@@ -17,9 +18,9 @@ export default function DuetPage() {
             <p className="agency-kicker">Piano practice app</p>
             <h1 className="mt-4 text-7xl font-semibold md:text-8xl">Duet</h1>
             <p className="mt-6 max-w-xl text-xl leading-relaxed text-cool-white/90">
-              Play a chord with your left hand and a scale with your right.
-              Duet shows both parts side by side, with each key marked for
-              the finger that plays it.
+              Build your own chord progression. Play the chords with your
+              left hand and use the scale on the right to find the melody
+              you’d normally sing.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-5">
               <a
@@ -50,25 +51,33 @@ export default function DuetPage() {
         <section className="agency-shell">
           <div className="mx-auto grid max-w-7xl items-center gap-10 px-5 py-16 sm:px-8 md:py-24 lg:grid-cols-2 lg:gap-20">
             <div className="lg:order-last">
-              <p className="agency-kicker">Session design</p>
+              <p className="agency-kicker">Practice by ear</p>
               <h2 className="mt-4 text-4xl font-semibold md:text-5xl">
-                One scale, five chords
+                Build your own progression
               </h2>
-              <div className="mt-6 space-y-5 text-lg leading-relaxed text-cool-white/85">
-                <p>
-                  Duet started with a simple exercise. Keep the right hand on
-                  the E major scale while the left moves through E, B, C♯ minor,
-                  G♯ minor and A. We built a session editor so players can
-                  change that progression, hold either hand steady or pair two
-                  new patterns at every step.
-                </p>
-                <p>
-                  At the piano, Focus mode hides the editing controls. Listen
-                  to either hand, slow the tempo and loop the sequence until
-                  the changes feel familiar. Sessions stay on the device,
-                  ready for the next practice.
-                </p>
-              </div>
+              <ol className="mt-6 list-decimal space-y-5 pl-6 text-lg leading-relaxed text-cool-white/90">
+                <li className="pl-2">
+                  Open <strong>Sessions</strong>, tap <strong>New session</strong>
+                  {" "}and name it after the song you want to practice.
+                </li>
+                <li className="pl-2">
+                  Choose <strong>Fixed right</strong> (on the web, <strong>Same
+                  right hand for every step</strong>). Set the right hand to
+                  the song’s scale. The editor pictured here uses E major.
+                  Choose C major for the songs below.
+                </li>
+                <li className="pl-2">
+                  Pick the first left-hand chord, then tap <strong>Add step</strong>
+                  {" "}for each new row, even when a chord repeats. For the first
+                  song, enter C major, C major, G major and C major. Use the
+                  arrows to reorder steps.
+                </li>
+                <li className="pl-2">
+                  Tap <strong>Save</strong>. Play the chords alone while you
+                  sing the tune. Once the changes feel easy, play what you
+                  sang with your right hand.
+                </li>
+              </ol>
             </div>
             <Image
               src="/images/duet/editor.png"
@@ -80,7 +89,8 @@ export default function DuetPage() {
             />
           </div>
         </section>
-        <section id="support" className="mx-auto max-w-7xl px-5 py-16 sm:px-8 md:py-24">
+        <SongExamples />
+        <section id="support" className="mx-auto max-w-7xl border-t border-muted-indigo px-5 py-16 sm:px-8 md:py-24">
           <p className="agency-kicker">Duet support</p>
           <h2 className="mt-4 text-4xl font-semibold">Need help with Duet?</h2>
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-cool-white/85">
