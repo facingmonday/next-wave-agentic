@@ -35,8 +35,8 @@ export default function DuetPrivacyPage() {
             Last updated <time dateTime="2026-12-05">December 5, 2026</time>
           </p>
           <p className="mt-8 text-xl leading-relaxed">
-            This policy covers Duet Chord &amp; Scales Companion and the Duet
-            web app. You can practice without an account. Your practice library
+            This policy covers Duet Chord &amp; Scales Companion for iPhone
+            and iPad and the Duet web app. You can practice without an account. Your practice library
             stays on your device.
           </p>
 
@@ -61,10 +61,11 @@ export default function DuetPrivacyPage() {
               <p>
                 Saved sessions remain available until you delete them or clear
                 the stored data. To remove one, open <strong>Sessions</strong>,
-                choose <strong>Delete</strong> for that session and confirm.
+                tap the session’s trash icon and confirm deletion.
                 To remove all local sessions and settings, delete the app and
                 its data from your device or clear site data for the Duet web
-                app in your browser. Device backups may keep a copy depending
+                app in your browser. Offloading the app can leave its data on
+                your device. Device backups may keep a copy depending
                 on your backup settings.
               </p>
             </section>
@@ -72,18 +73,28 @@ export default function DuetPrivacyPage() {
             <section>
               <h2>App updates and web hosting</h2>
               <p>
-                The mobile app checks for updates through Expo. Expo receives
+                The mobile app checks for updates through Expo over an
+                encrypted connection. Expo receives
                 your IP address, a random identifier for the app installation,
                 platform and version details, and, if an update fails, details
-                about the failed launch. Expo uses these records to deliver
+                such as the failed update ID and a short launch error message.
+                Expo uses these records to deliver
                 updates, measure installations and diagnose failures. These
                 checks do not send your practice library.
               </p>
               <p className="mt-4">
                 Expo retains launch error text in request logs for three days.
-                See <a href="https://docs.expo.dev/eas-update/store-privacy-declarations/">Expo’s update data disclosure</a>{" "}
+                See{" "}
+                <a href="https://docs.expo.dev/eas-update/store-privacy-declarations/">
+                  Expo’s update data disclosure
+                </a>{" "}
                 and <a href="https://expo.dev/privacy">privacy policy</a> for
                 details about other records and retention.
+              </p>
+              <p className="mt-4">
+                Apple handles App Store downloads, iCloud backups and
+                TestFlight feedback under its own{" "}
+                <a href="https://www.apple.com/legal/privacy/">privacy policy</a>.
               </p>
               <p className="mt-4">
                 When you open Duet in a browser, the hosting provider receives
@@ -104,13 +115,11 @@ export default function DuetPrivacyPage() {
             <section>
               <h2>Questions and privacy requests</h2>
               <p>
-                Email Next Wave Agentic at{" "}
-                <a className="break-words" href="mailto:info@nextwaveagentic.com">
-                  info@nextwaveagentic.com
-                </a>{" "}
-                with questions or to request deletion of support correspondence.
-                If you contact us, we use your email address and message to
-                respond. You do not need to send us your practice library.
+                Email <a href="mailto:jay@nwaapps.com">jay@nwaapps.com</a>{" "}
+                with questions or to request a review or deletion of support
+                correspondence. We use your email address and the information
+                you include to respond and follow up. Please leave sensitive
+                information out of screenshots.
               </p>
               <p className="mt-4">
                 We’ll post any changes to this policy here and update the date
