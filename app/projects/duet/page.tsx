@@ -1,0 +1,88 @@
+import Image from "next/image";
+import Link from "next/link";
+import { Footer } from "@/components/Footer";
+import { Header } from "@/components/Header";
+import { ProjectHelpCTA } from "@/components/ProjectHelpCTA";
+import { buildProjectMetadata } from "@/lib/project-metadata";
+
+export const metadata = buildProjectMetadata("duet");
+
+export default function DuetPage() {
+  return (
+    <>
+      <Header />
+      <main>
+        <section className="mx-auto grid max-w-7xl items-center gap-12 px-5 pt-28 pb-16 sm:px-8 md:pt-40 md:pb-24 lg:grid-cols-5">
+          <div className="lg:col-span-2">
+            <p className="agency-kicker">Piano practice app</p>
+            <h1 className="mt-4 text-7xl font-semibold md:text-8xl">Duet</h1>
+            <p className="mt-6 max-w-xl text-xl leading-relaxed text-cool-white/90">
+              Play a chord with your left hand and a scale with your right.
+              Duet shows both parts side by side, with each key marked for
+              the finger that plays it.
+            </p>
+            <div className="mt-8 flex flex-wrap items-center gap-5">
+              <a
+                href="https://duet-piano-jp-4286.facingmonday.chatgpt.site/"
+                className="rounded-full bg-cool-white px-6 py-3 font-semibold text-night-navy transition-transform hover:scale-105"
+              >
+                Open Duet <span aria-hidden="true">↗</span>
+              </a>
+              <Link
+                href="/projects"
+                className="font-medium transition-colors hover:text-neon-pink"
+              >
+                All projects
+              </Link>
+            </div>
+          </div>
+          <Image
+            src="/images/duet/practice.png"
+            alt="Duet highlighting the E major chord in green and the E major scale in purple, with numbered finger positions"
+            width={1024}
+            height={680}
+            sizes="(min-width: 1280px) 710px, (min-width: 1024px) 56vw, 100vw"
+            priority
+            className="w-full rounded-2xl border border-cool-white/15 shadow-2xl lg:col-span-3"
+          />
+        </section>
+
+        <section className="agency-shell">
+          <div className="mx-auto grid max-w-7xl items-center gap-10 px-5 py-16 sm:px-8 md:py-24 lg:grid-cols-2 lg:gap-20">
+            <div className="lg:order-last">
+              <p className="agency-kicker">Session design</p>
+              <h2 className="mt-4 text-4xl font-semibold md:text-5xl">
+                One scale, five chords
+              </h2>
+              <div className="mt-6 space-y-5 text-lg leading-relaxed text-cool-white/85">
+                <p>
+                  Duet started with a simple exercise. Keep the right hand on
+                  the E major scale while the left moves through E, B, C♯ minor,
+                  G♯ minor and A. We built a session editor so players can
+                  change that progression, hold either hand steady or pair two
+                  new patterns at every step.
+                </p>
+                <p>
+                  At the piano, Focus mode hides the editing controls. Listen
+                  to either hand, slow the tempo and loop the sequence until
+                  the changes feel familiar. Sessions stay on the device,
+                  ready for the next practice.
+                </p>
+              </div>
+            </div>
+            <Image
+              src="/images/duet/editor.png"
+              alt="Session editor with five left-hand chords and a fixed E major scale for the right hand"
+              width={1024}
+              height={768}
+              sizes="(min-width: 1280px) 568px, (min-width: 1024px) 45vw, 100vw"
+              className="w-full rounded-2xl"
+            />
+          </div>
+        </section>
+        <ProjectHelpCTA />
+      </main>
+      <Footer />
+    </>
+  );
+}

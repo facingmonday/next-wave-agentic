@@ -16,6 +16,16 @@ export type SiteProject = {
  */
 export const projects: SiteProject[] = [
   {
+    id: "duet",
+    title: "Duet",
+    description:
+      "A piano practice app that pairs left-hand chords with right-hand scales on two color-coded keyboards.",
+    image: "/images/duet/practice.png",
+    href: "/projects/duet",
+    tags: ["Music", "Education", "App"],
+    services: ["App", "Web"],
+  },
+  {
     id: "scalelxp",
     title: "ScaleLXP",
     description:
